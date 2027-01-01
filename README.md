@@ -22,6 +22,7 @@ A simple and responsive **Google Homepage Clone** built using **HTML5**, **CSS3*
 - Clean & Minimal UI – Simple and modern interface inspired by Google.
 - Styled Search Bar – Rounded input field with clean styling and focus effects.
 - Interactive Hover Effects – Smooth hover effects on buttons and links for better UX.
+- Cross-Device Compatibility – Optimized layout for different screen sizes.
 
 ---
 
